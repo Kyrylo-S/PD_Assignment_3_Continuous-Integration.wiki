@@ -1,6 +1,6 @@
 Welcome to the PD_Assignment_3_Continuous-Integration wiki!
 
-## Aims of the "Buick" project.
+## Aims of the "Buick" project:
 
 1. To create an online platform, where customer can see all available options.
 2. To let customers, who live in rural territories reliable and up-to-date information.
