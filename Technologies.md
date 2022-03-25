@@ -3,6 +3,16 @@ Technologies used:
 considering security demands of the consumer it was decided to develop 
 the application with NodeJS.
 
+Benefits of sing NodeJS:
+- generate dynamic page content
+- create, open, read, write, delete, and close files on the server
+- collect form data
+- add, delete, modify data in your database
+- files contain tasks that will be executed on certain events
+Also, typical event is someone trying to access a port on the server
+Node.js files must be initiated on the server before having any effect
+Node.js files have extension ".js"
+
 The front-end has been done using EJS.
 There are three EJS files - form, header and nav.
 
