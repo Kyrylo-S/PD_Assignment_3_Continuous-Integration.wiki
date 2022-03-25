@@ -27,3 +27,15 @@ The programming language is NodeJS, it is in the page index.js, and the code is 
 It can be seen even on the beginning of the file, as Node frameworks must be connected by the special code.
 The same for the Express framework. This is code of the links:
 
+const express = require ('express');
+const path = require ('path');
+
+const {check, validationResult} = require('express-validator');
+const { RSA_PSS_SALTLEN_DIGEST } = require('constants');
+
+var MySite=express();
+MySite.use(express.urlencoded({extended:true}));
+
+MySite.set('views', path.join(__dirname, 'views'));
+MySite.use(express.static(__dirname + '/public'));
+MySite.set('view engine','ejs');
